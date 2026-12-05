@@ -41,7 +41,7 @@ Ten original synthetic controls retain 19 rounds, 13 models, 32 atomic queries a
 
 ## Limits
 
-At most six atoms, eight indexed rules and 65,536 input bytes. Positive propositional definite clauses only: no negation, denials, variables, functions, relation tuples, unification, SLD search or full Datalog/Prolog syntax. Counts are exact finite enumeration, not probabilities or scalability evidence. Supports are subsets of initial facts, not all proof trees, rule provenance or causal explanations. Native verification shares input validation with generation and validates the canonical report, not a formal proof or signed source. The browser has no independent report verifier. Established inference/model theory, not a new algorithm or a production rule engine.
+At most six atoms, eight indexed rules and 65,536 input bytes. Positive propositional definite clauses only: no negation, denials, variables, functions, relation tuples, unification, SLD search or full Datalog/Prolog syntax. Counts come from exhaustive enumeration, not probabilities or scalability evidence. Supports are subsets of initial facts, not all proof trees, rule provenance or causal explanations. Native verification shares input validation with generation and validates the canonical report, not a formal proof or signed source. The browser has no independent report verifier. Established inference/model theory, not a new algorithm or a production rule engine.
 
 ## Rule-deletion audit
 
